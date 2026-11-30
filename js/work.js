@@ -14,7 +14,8 @@ window.WORK = [
   "paras": [
    "I developed reusable components, enhanced customer journeys, and adhered to engineering best practices such as TDD, BDD, SOLID, DRY, and KISS. I worked closely with UX/UI, Analytics, and Architecture teams, supported critical applications through effective monitoring, and contributed to design-led workflows using Figma.",
    "I migrated legacy Redux implementations to Redux Toolkit and supported the transition of automated tests from Cypress to Playwright. I also refactored components to support new features and resolve defects — such as improving filter menus and range-based search results — while writing comprehensive Playwright and Jest tests for all delivered code and setting up Optimizely tests for A/B testing. Additionally, I collaborated with QA to maintain robust Playwright end-to-end test coverage, and worked with screen reader technology to ensure the site meets AAA standards for accessibility.",
-   "Along the way I built the Filters pull-out menu and the Guided search carousel on the product listing page."
+   "Along the way I built the Filters pull-out menu and the Guided search carousel on the product listing page.",
+   "I also designed and built Merchandising Web, an internal tool, from scratch, integrated with our Algolia search backend. It gives the Digital Trade team a self-service way to promote, demote or block products on category pages, with a guided rule builder, plain-English rule summaries, scheduling and a debug mode that previews the generated Algolia rule."
   ],
   "tags": [
    "React",
@@ -29,17 +30,30 @@ window.WORK = [
    "Jest",
    "Optimizely",
    "CI/CD GitHub Actions",
-   "Azure DevOps"
+   "Azure DevOps",
+   "Algolia"
   ],
-  "note": "ASOS pull-out menu feature and website",
+  "note": "ASOS pull-out menu feature and website, and the Merchandising Web internal tool",
   "imgs": [
    [
-    "images/asos1.png",
+    "images/asos/asos1.png",
     "ASOS Filters pull-out menu"
    ],
    [
-    "images/asos-guided-search.jpg",
+    "images/asos/asos-guided-search.jpg",
     "ASOS Guided search carousel of image tiles on the Women’s Tops page"
+   ],
+   [
+    "images/asos/asos-merch-rules.png",
+    "Merchandising Web: searchable list of live merchandising rules for the Digital Trade team"
+   ],
+   [
+    "images/asos/asos-merch-edit.png",
+    "Merchandising Web rule builder: category selection, rule type (block, demote or promote), conditions, exceptions and scheduling"
+   ],
+   [
+    "images/asos/asos-merch-debug.png",
+    "Merchandising Web debug mode: preview of the Algolia rule generated from the rule builder"
    ]
   ]
  },
